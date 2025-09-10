@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Pantry - Fridge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="groceries.html">Groceries</a>
+      <a href="fridge.html" class="active">Your Fridge</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Add Item Form -->
+    <section class="add-item-form">
+      <h2>Add New Item</h2>
+      <form id="item-form">
+        <input type="text" id="item-name" placeholder="Item Name" required>
+        <input type="date" id="expiry-date" required>
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+      <h2>Pantry Inventory</h2>
+      <ul id="item-list" class="item-list">
+        <!-- Items will be listed here -->
+      </ul>
+    </section>
+
+    <!-- Smart Suggestions -->
+    <section class="smart-suggestions">
+      <h2>Smart Suggestions</h2>
+      <div id="suggestions-area">
+        <!-- Suggestions will show here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+<footer > Your Fridge now on your device </footer>
+</html>
